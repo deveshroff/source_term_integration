@@ -32,10 +32,10 @@ Here we show how to implement the 2D Finite Volume Integration in both Polar Coo
 
 The folder `plots/` contains figures showing the variation in $M(r)$ along the equitorial plane for various cases:
 
->  Simpson's 1/3 in comparison with Simpson's Composite Method.
->  Three point Finite Volume Method along the radial direction.
->  Five point Finite Volume Method along the radial and $\theta$ direction.
->  Default Subroutine.
->  Comparison of default subroutine with 5 point FVM.
+-  Simpson's 1/3 in comparison with Simpson's Composite Method.
+-  Three point Finite Volume Method along the radial direction.
+-  Five point Finite Volume Method along the radial and $\theta$ direction.
+-  Default Subroutine.
+-  Comparison of default subroutine with 5 point FVM.
 
 
