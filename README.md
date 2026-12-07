@@ -28,6 +28,11 @@ Using the reduced forms of the source term functions, we compute the values of s
 
 Here we show how to implement the 2D Finite Volume Integration in both Polar Coordinates and Cartesian Coordinates, and test with dummy function over different ranges of r and $\theta$. Function `integration_polar` lists the weight factors associated with the 5 points considered while integrating - center/centroid, left_i, right_i, up_j and down_j. Here the "i" index is associated with the radial direction and the "j" index is associated witht the $\theta$ direction.
 
+
+### Report
+
+A short brief write up about this project is also uploaded (`rp_report_shroff.pdf`), explaining the approaches used, along with the calculations for the Multidimensional Volume Integration, and the conclusion about the project.
+
 ### Plots
 
 The folder `plots/` contains figures showing the variation of $M(r)$ in $r$ along the equitorial plane for various cases:
