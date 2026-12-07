@@ -16,17 +16,17 @@ git clone https://github.com/deveshroff/source_term_integration.git
 cd source_term_integration
 ```
 
-### Expanding the Source Matrix - `bhac_supp.py`
+### Expanding the Source Matrix
 
-This file contains the expanded version of the non zero terms of the Source Matrix (S_2_1, S_2_2 and S_tau) found using Sympy module, along with their reduced version in terms of known functions $\alpha$, $\beta$, $\sigma$ and $\sum$. We show the difference between the values of the source terms integrated using the raw forms and the reduced forms, as a sanity check of our work.
+The file `bhac_supp.py` contains the expanded version of the non zero terms of the Source Matrix (S_2_1, S_2_2 and S_tau) found using Sympy module, along with their reduced version in terms of known functions $\alpha$, $\beta$, $\sigma$ and $\sum$. We show the difference between the values of the source terms integrated using the raw forms and the reduced forms, as a sanity check of our work.
 
-### Integration using Simpson's Methods - `bhac_simp.py`
+### Integration using Simpson's Methods
 
-Using the reduced forms of the source term functions, we compute the values of source terms over a range, away from the inner boundary, with pre-set values for variables like pressure, density, magnetic field, spin parameter etc. We use the center while computing the averages over a particular cell using the default Simpson's weight factors, and when using centroids we use the updated Simpson's composite weight factors for non-uniform spacing, and check their 4th order accuracy.
+Using the reduced forms of the source term functions, `bhac_simp.py` compute the values of source terms over a range, away from the inner boundary, with pre-set values for variables like pressure, density, magnetic field, spin parameter etc. We use the center while computing the averages over a particular cell using the default Simpson's weight factors, and when using centroids we use the updated Simpson's composite weight factors for non-uniform spacing, and check their 4th order accuracy.
 
-### Multidimensional Volume Integration - `2d_integration.py`
+### Multidimensional Volume Integration 
 
-Here we show how to implement the 2D Finite Volume Integration in both Polar Coordinates and Cartesian Coordinates, and test with dummy function over different ranges of r and $\theta$. Function `integration_polar` lists the weight factors associated with the 5 points considered while integrating - center/centroid, left_i, right_i, up_j and down_j. Here the "i" index is associated with the radial direction and the "j" index is associated witht the $\theta$ direction.
+`2d_integration.py` shows how to implement the 2D Finite Volume Integration in both Polar Coordinates and Cartesian Coordinates, and test with dummy function over different ranges of r and $\theta$. Function `integration_polar` lists the weight factors associated with the 5 points considered while integrating - center/centroid, left_i, right_i, up_j and down_j. Here the "i" index is associated with the radial direction and the "j" index is associated witht the $\theta$ direction.
 
 
 ### Report
