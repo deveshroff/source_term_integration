@@ -22,9 +22,20 @@ This file contains the expanded version of the non zero terms of the Source Matr
 
 ### Integration using Simpson's Methods - `bhac_simp.py`
 
-Using the reduced forms of the source term functions, we compute the values of source terms over a range, away from the inner boundary, with pre-set values for variables like pressure, density, magnetic field, spin parameter etc. We use the center while computing the averages over a particular cell using the default Simpson's weight factors, and when using centroids we use the updated Simpson's composite factors for non-uniform spacing, and check their 4th order accuracy.
+Using the reduced forms of the source term functions, we compute the values of source terms over a range, away from the inner boundary, with pre-set values for variables like pressure, density, magnetic field, spin parameter etc. We use the center while computing the averages over a particular cell using the default Simpson's weight factors, and when using centroids we use the updated Simpson's composite weight factors for non-uniform spacing, and check their 4th order accuracy.
 
 ### Multidimensional Volume Integration - `2d_integration.py`
 
 Here we show how to implement the 2D Finite Volume Integration in both Polar Coordinates and Cartesian Coordinates, and test with dummy function over different ranges of r and $\theta$. Function `integration_polar` lists the weight factors associated with the 5 points considered while integrating - center/centroid, left_i, right_i, up_j and down_j. Here the "i" index is associated with the radial direction and the "j" index is associated witht the $\theta$ direction.
+
+### Plots
+
+The folder `plots/` contains figures showing the variation in $M(r)$ along the equitorial plane for various cases:
+
+>  Simpson's 1/3 in comparison with Simpson's Composite Method.
+>  Three point Finite Volume Method along the radial direction.
+>  Five point Finite Volume Method along the radial and $\theta$ direction.
+>  Default Subroutine.
+>  Comparison of default subroutine with 5 point FVM.
+
 
