@@ -1,7 +1,7 @@
 # Source Term Integration
 
 The aim of this research project was to test new numerical integration methods to improve upon earlier
-results of integrating the Source function (S) used while simulating Black Hole accretion in General Relativistic Magneto-Hydrodynamics (GRMHD), building upon the code written by Dr. Sudip K Garain. 
+results of integrating the Source function (S) used while simulating Black Hole accretion in General Relativistic Magneto-Hydrodynamics (GRMHD), building upon the code written by Dr Sudip K Garain. 
 
 ---
 ## Overview
@@ -30,11 +30,11 @@ Here we show how to implement the 2D Finite Volume Integration in both Polar Coo
 
 ### Plots
 
-The folder `plots/` contains figures showing the variation in $M(r)$ along the equitorial plane for various cases:
+The folder `plots/` contains figures showing the variation of $M(r)$ in $r$ along the equitorial plane for various cases:
 
 -  Simpson's 1/3 in comparison with Simpson's Composite Method.
--  Three point Finite Volume Method along the radial direction.
--  Five point Finite Volume Method along the radial and $\theta$ direction.
+-  Three point Finite Volume Method integrating along only the radial direction.
+-  Five point Finite Volume Method cell average using radial and $\theta$ points.
 -  Default Subroutine.
 -  Comparison of default subroutine with 5 point FVM.
 
